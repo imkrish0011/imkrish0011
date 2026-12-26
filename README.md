@@ -1,13 +1,16 @@
 <!-- ========================================================================= -->
 <!--  01001011 // KRISH SHARMA (@imkrish0011) — GITHUB PROFILE README          -->
-<!--  Theme: Obsidian Systems Architecture · Bespoke Animated SVG Edition      -->
+<!--  100% Single-File Self-Contained · Copy-Paste Ready · Zero Local Assets   -->
 <!-- ========================================================================= -->
 
 <div align="center">
 
-<!-- BESPOKE ANIMATED HERO BANNER -->
+<!-- HERO BANNER: OBSIDIAN-TO-TERRACOTTA VENOM WAVE -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070A0F,45:131926,82:2A1812,100:D97757&height=230&section=header&text=KRISH%20SHARMA&fontSize=62&fontColor=F8FAFC&stroke=D97757&strokeWidth=1&fontAlignY=42&desc=01001011%20%E2%80%A2%20SYSTEMS%20ENGINEER%20%E2%80%A2%20AI%20MEMORY%20RESEARCHER%20%E2%80%A2%20QUANTUM%20BUILDER&descSize=13&descAlignY=66&descColor=E2E8F0&animation=fadeIn" alt="Krish Sharma" />
+
+<!-- CYCLING TERMINAL SUBTITLE -->
 <a href="https://www.justkrish.me/">
-<img width="100%" src="./assets/hero.svg" alt="Krish Sharma — Systems Engineer, AI Memory Researcher & Quantum Builder" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=950&color=D97757&center=true&vCenter=true&width=780&lines=Building+tools+with+cognitive+leverage.;ArchViz+Studio+%E2%80%94+150%2B+Cloud+Primitives+%C2%B7+1M+RPS+%C2%B7+530%2B+Users;ChronoHMG+%E2%80%94+Formal+AI+Memory+OS+(64p+Paper+%2B+Python+SDK);Hilbert+%E2%80%94+16-Qubit+OpenQASM+3.0+Local+Quantum+Studio;Built+it.+Broke+it.+Fixed+it." alt="Krish Sharma Headline" />
 </a>
 
 <!-- ACTION BAR -->
@@ -20,6 +23,14 @@
 <a href="mailto:krish.qcai@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20Hello-090C10?style=for-the-badge&logo=gmail&logoColor=D97757&labelColor=161B22" alt="Email" /></a>
 </p>
 
+<!-- LIVE STATUS STRIP -->
+<p align="center">
+<img src="https://img.shields.io/badge/OPERATIONAL-Greater%20Noida%2C%20IN-21262D?style=flat-square&logo=statuspage&logoColor=10B981&labelColor=161B22" alt="Operational" />
+<img src="https://img.shields.io/badge/ARCHVIZ%20BETA-530%2B%20Users-D97757?style=flat-square&labelColor=161B22" alt="ArchViz Users" />
+<img src="https://img.shields.io/badge/PARALLAX%202026-Runner--Up-58A6FF?style=flat-square&labelColor=161B22" alt="PARALLAX 2026" />
+<img src="https://img.shields.io/badge/CHRONOHMG-64p%20Research%20Paper-A371F7?style=flat-square&labelColor=161B22" alt="ChronoHMG" />
+</p>
+
 </div>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D97757,100:0D1117&height=2" alt="divider" />
@@ -27,7 +38,7 @@
 01 // SYSTEM MANIFEST
 
 <div align="center">
-<img width="100%" src="./assets/manifest.svg" alt="Krish Sharma Terminal Workstation Manifest" />
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=1100&pause=200&color=E6EDF3&background=0B0F17&vCenter=true&multiline=true&repeat=false&width=840&height=205&lines=%24+cat+krish%40imkrish0011%3A~%2Fprofile.toml;IDENTITY+++%3A%3A+Krish+Sharma+%C2%B7+01001011+%C2%B7+CS+Undergrad+%26+Systems+Builder;METHOD+++++%3A%3A+Built+it.+Broke+it.+Fixed+it.+%C2%B7+Dark-Mode+%2F+Zero+Clutter;SHIPPING+++%3A%3A+ArchViz+Studio+(530%2B+users+%C2%B7+1M+RPS+%C2%B7+7.1+MB+Go+Agent);RESEARCH+++%3A%3A+ChronoHMG+%E2%80%94+Formal+AI+Memory+OS+(64p+Paper+%2B+MCP+Daemon);EXPLORING++%3A%3A+OpenQASM+3.0+Transpilation+%C2%B7+Surface+Code+QEC+%C2%B7+Nexus+(Harari)" alt="Live Animated Terminal Profile" />
 </div>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2" alt="divider" />
@@ -142,9 +153,15 @@
 </tr>
 </table>
 
-<!-- BESPOKE ANIMATED ARCHITECTURE BLUEPRINT -->
+<!-- CHRONOHMG VISUAL PIPELINE STRIP (100% SINGLE-FILE RENDERABLE) -->
 <div align="center">
-<img width="100%" src="./assets/architecture.svg" alt="Engineering Ecosystem Topology and ChronoHMG Temporal Memory Pipeline" />
+<sub><b>CHRONOHMG // 3-LAYER TEMPORAL MEMORY OPERATING SYSTEM PIPELINE</b></sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/01-TAINT_%26_SCOPE_GATE-D97757?style=for-the-badge&labelColor=161B22" alt="Taint Gate" />
+<img src="https://img.shields.io/badge/02-L1_ATOMIC_FACTS-58A6FF?style=for-the-badge&labelColor=161B22" alt="L1 Facts" />
+<img src="https://img.shields.io/badge/03-L2_DECAY_%26_CONCEPTS-A371F7?style=for-the-badge&labelColor=161B22" alt="L2 Concepts" />
+<img src="https://img.shields.io/badge/04-L3_CATEGORY_GRAPH-10B981?style=for-the-badge&labelColor=161B22" alt="L3 Graph" />
+<img src="https://img.shields.io/badge/05-SQLITE_WAL_%2B_MCP-E6EDF3?style=for-the-badge&labelColor=161B22" alt="SQLite WAL and MCP" />
 </div>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2" alt="divider" />
@@ -249,6 +266,6 @@
 <a href="https://x.com/signin_as_krish"><img src="https://img.shields.io/badge/@signin__as__krish-161B22?style=flat-square&logo=x&logoColor=E6EDF3" alt="X" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1C2430,55:121821,100:090C10&height=115&section=footer&text=01001011%20%E2%80%A2%20BUILT%20IT.%20BROKE%20IT.%20FIXED%20IT.&fontSize=14&fontColor=8B949E&fontAlignY=72" alt="Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:D97757,25:2A1812,65:131926,100:070A0F&height=115&section=footer&text=01001011%20%E2%80%A2%20BUILT%20IT.%20BROKE%20IT.%20FIXED%20IT.&fontSize=14&fontColor=CBD5E1&fontAlignY=72" alt="Footer" />
 
 </div>
