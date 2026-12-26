@@ -1,16 +1,13 @@
 <!-- ========================================================================= -->
 <!--  01001011 // KRISH SHARMA (@imkrish0011) — GITHUB PROFILE README          -->
-<!--  Theme: Obsidian Systems Architecture · High-Contrast Dark Minimalism     -->
+<!--  Theme: Obsidian Systems Architecture · Bespoke Animated SVG Edition      -->
 <!-- ========================================================================= -->
 
 <div align="center">
 
-<!-- HERO HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090C10,45:121821,100:1C2430&height=220&section=header&text=KRISH%20SHARMA&fontSize=60&fontColor=F0F6FC&fontAlignY=38&desc=01001011%20%E2%80%A2%20SYSTEMS%20ENGINEER%20%E2%80%A2%20AI%20MEMORY%20RESEARCHER%20%E2%80%A2%20QUANTUM%20BUILDER&descSize=13&descAlignY=61&descColor=D97757&animation=fadeIn" alt="Krish Sharma" />
-
-<!-- ANIMATED TERMINAL SUBTITLE -->
+<!-- BESPOKE ANIMATED HERO BANNER -->
 <a href="https://www.justkrish.me/">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=E6EDF3&center=true&vCenter=true&width=760&lines=Building+tools+with+cognitive+leverage.;ArchViz+Studio+%E2%80%94+150%2B+Cloud+Primitives+%C2%B7+1M+RPS+%C2%B7+530%2B+Users;ChronoHMG+%E2%80%94+Formal+AI+Memory+Operating+System+(64p+Paper+%2B+SDK);Hilbert+%E2%80%94+16-Qubit+OpenQASM+3.0+Local+Quantum+Studio;Built+it.+Broke+it.+Fixed+it." alt="Krish Sharma Terminal Typing" />
+<img width="100%" src="./assets/hero.svg" alt="Krish Sharma — Systems Engineer, AI Memory Researcher & Quantum Builder" />
 </a>
 
 <!-- ACTION BAR -->
@@ -23,57 +20,15 @@
 <a href="mailto:krish.qcai@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20Hello-090C10?style=for-the-badge&logo=gmail&logoColor=D97757&labelColor=161B22" alt="Email" /></a>
 </p>
 
-<!-- LIVE STATUS STRIP -->
-<p align="center">
-<img src="https://img.shields.io/badge/OPERATIONAL-Greater%20Noida%2C%20IN-21262D?style=flat-square&logo=statuspage&logoColor=10B981&labelColor=161B22" alt="Operational" />
-<img src="https://img.shields.io/badge/ARCHVIZ%20BETA-530%2B%20Users-D97757?style=flat-square&labelColor=161B22" alt="ArchViz Users" />
-<img src="https://img.shields.io/badge/PARALLAX%202026-Runner--Up-58A6FF?style=flat-square&labelColor=161B22" alt="PARALLAX 2026" />
-<img src="https://img.shields.io/badge/CHRONOHMG-64p%20Research%20Paper-A371F7?style=flat-square&labelColor=161B22" alt="ChronoHMG" />
-</p>
-
 </div>
 
-<!-- GLOWING ACCENT DIVIDER -->
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D97757,100:0D1117&height=2" alt="divider" />
 
 01 // SYSTEM MANIFEST
 
-<table>
-<tr>
-<td width="46%" valign="top">
-<img src="https://img.shields.io/badge/krish@imkrish0011-whoami-D97757?style=for-the-badge&logo=gnubash&logoColor=F0F6FC&labelColor=161B22" alt="whoami" />
-<br/><br/>
-<b>Krish Sharma</b> — CS undergraduate engineering high-density cloud simulators, formal AI memory systems, quantum circuit workstations, and zero-knowledge web tools.
-<br/><br/>
-<code>SIGNATURE</code> &nbsp;<kbd>01001011</kbd> <sub>(Binary 'K')</sub><br/>
-<code>BASE</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Greater Noida, IN · <code>UTC+05:30</code><br/>
-<code>METHOD</code> &nbsp;&nbsp;&nbsp;&nbsp; <i>Built it. Broke it. Fixed it.</i><br/>
-<code>DESIGN</code> &nbsp;&nbsp;&nbsp;&nbsp; Dark-mode default · zero clutter<br/>
-<code>RULE #1</code> &nbsp;&nbsp;&nbsp; Build only what is genuinely worth making.
-</td>
-<td width="54%" valign="top">
-<img src="https://img.shields.io/badge/RUNTIME-ACTIVE%20THREADS-58A6FF?style=for-the-badge&logo=linux&logoColor=F0F6FC&labelColor=161B22" alt="Active Threads" />
-<br/><br/>
-<img src="https://img.shields.io/badge/SHIPPING-ArchViz%20Studio-D97757?style=flat-square&labelColor=161B22" alt="Shipping" />
-
-
-
-
-  <sub>Scaling cloud infrastructure simulation, 5 compiler-validated IaC engines & the 7.1 MB Go monitoring agent (<b>530+ open beta users</b>).</sub>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/RESEARCH-ChronoHMG%20MOS-A371F7?style=flat-square&labelColor=161B22" alt="Research" />
-  <br/>
-
-  <sub>Formalizing hierarchical agent memory graphs (64-page paper, 8 axioms, 14 theorems) & shipping the zero-dependency Python kernel + MCP daemon.</sub>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/EXPLORING-OpenQASM%203.0%20%26%20QEC-58A6FF?style=flat-square&labelColor=161B22" alt="Exploring" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/READING-Nexus%20(Harari)-21262D?style=flat-square&labelColor=161B22" alt="Reading" />
-</td>
-
-
-</tr>
-</table>
+<div align="center">
+<img width="100%" src="./assets/manifest.svg" alt="Krish Sharma Terminal Workstation Manifest" />
+</div>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2" alt="divider" />
 
@@ -187,85 +142,10 @@
 </tr>
 </table>
 
-<!-- INTERACTIVE ARCHITECTURE BLUEPRINTS (100% HTML — NEVER BREAKS) -->
-<details>
-<summary><b>⚡ Expand Engineering Ecosystem — Domain Architecture Map</b></summary>
-
-
-
-
-<table>
-<tr>
-<th align="left">Domain</th>
-<th align="left">Production Systems</th>
-<th align="left">Core Engineering Specs</th>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/CLOUD_%26_INFRA-D97757?style=flat-square&labelColor=161B22" alt="Cloud" /></td>
-<td><b>ArchViz Studio</b> + <b>Go Local Agent</b></td>
-<td><code>150+ Primitives</code> → <code>1M RPS Sim</code> → <code>5 IaC Compilers</code> → <code>7.1 MB Go Daemon</code></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/AI_%26_MEMORY_OS-A371F7?style=flat-square&labelColor=161B22" alt="AI" /></td>
-<td><b>ChronoHMG</b> · <b>DhanMitr</b> · <b>PITSTART.AI</b></td>
-<td><code>3-Layer Graph</code> · <code>SQLite WAL + MCP</code> · <code>2-Stage RAG</code> · <code>F1 Pace ML</code></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/QUANTUM_SYSTEMS-58A6FF?style=flat-square&labelColor=161B22" alt="Quantum" /></td>
-<td><b>Hilbert Quantum Studio</b></td>
-<td><code>OpenQASM 3.0</code> → <code>16q Float64Array Sim</code> → <code>8-QPU Pareto</code> → <code>Surface Code QEC</code></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/PRIVACY_%26_WEB-10B981?style=flat-square&labelColor=161B22" alt="Privacy" /></td>
-<td><b>KAIRO</b> · <b>justkrish.me</b></td>
-<td><code>Web Crypto E2EE</code> · <code>Zero-Retention Logs</code> · <code>Terminal Portfolio OS</code></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>🧬 Expand ChronoHMG — 3-Layer Temporal Memory Pipeline</b></summary>
-
-
-
-
-<table>
-<tr>
-<td align="center" width="20%" valign="top">
-<img src="https://img.shields.io/badge/01-INGEST_%26_GATE-D97757?style=flat-square&labelColor=161B22" alt="Ingest" />
-<br/><br/>
-<b>Scope & Taint Guard</b><br/>
-<sub>Restricts session discovery to repo scope; blocks untrusted web taint from promoting to active memory.</sub>
-</td>
-<td align="center" width="20%" valign="top">
-<img src="https://img.shields.io/badge/02-LAYER_1_FACTS-58A6FF?style=flat-square&labelColor=161B22" alt="Layer 1" />
-<br/><br/>
-<b>Atomic Facts</b><br/>
-<sub>Stores provenance + <code>valid_from</code> / <code>valid_until</code> intervals instead of destructive overwrites.</sub>
-</td>
-<td align="center" width="20%" valign="top">
-<img src="https://img.shields.io/badge/03-LAYER_2_CONCEPTS-A371F7?style=flat-square&labelColor=161B22" alt="Layer 2" />
-<br/><br/>
-<b>Decay & Proof</b><br/>
-<sub>Separates tentative claims from trusted habits via evidence weighting & temporal decay.</sub>
-</td>
-<td align="center" width="20%" valign="top">
-<img src="https://img.shields.io/badge/04-LAYER_3_GRAPH-10B981?style=flat-square&labelColor=161B22" alt="Layer 3" />
-<br/><br/>
-<b>Category Index</b><br/>
-<sub>Hierarchical retrieval routes only relevant memory subgraphs into agent context windows.</sub>
-</td>
-<td align="center" width="20%" valign="top">
-<img src="https://img.shields.io/badge/05-STORAGE_%26_MCP-E6EDF3?style=flat-square&labelColor=161B22" alt="Storage" />
-<br/><br/>
-<b><code>chronohmgd</code></b><br/>
-<sub>SQLite WAL + hash-chained JSONL cold archive exposed over MCP & REST APIs.</sub>
-</td>
-</tr>
-</table>
-
-</details>
+<!-- BESPOKE ANIMATED ARCHITECTURE BLUEPRINT -->
+<div align="center">
+<img width="100%" src="./assets/architecture.svg" alt="Engineering Ecosystem Topology and ChronoHMG Temporal Memory Pipeline" />
+</div>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2" alt="divider" />
 
@@ -305,18 +185,15 @@
 
 <div align="center">
 
-<!-- ROW 1: SIDE-BY-SIDE STATS & STREAK (MATCHED WIDTHS) -->
 <p align="center">
 <img width="48%" src="https://github-stats-extended.vercel.app/api?username=imkrish0011&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=21262D&title_color=D97757&icon_color=D97757&text_color=C9D1D9&include_all_commits=true&count_private=true&custom_title=KRISH%20%2F%2F%20TELEMETRY" alt="GitHub Stats" />
 <img width="48%" src="https://streak-stats.demolab.com/?user=imkrish0011&background=0D1117&border=21262D&stroke=21262D&ring=D97757&fire=D97757&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=D97757&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
 </p>
 
-<!-- ROW 2: WIDE HORIZONTAL LANGUAGE MATRIX (COMPACT BAR) -->
 <p align="center">
 <img width="72%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=imkrish0011&layout=compact&langs_count=8&card_width=540&bg_color=0D1117&border_color=21262D&title_color=D97757&text_color=C9D1D9&custom_title=LANGUAGE%20MATRIX" alt="Language Matrix" />
 </p>
 
-<!-- ROW 3: MATCHED OPEN-SOURCE REPO CARDS -->
 <p align="center">
 <a href="https://github.com/imkrish0011/kairo">
 <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=imkrish0011&repo=kairo&bg_color=0D1117&border_color=21262D&title_color=D97757&icon_color=58A6FF&text_color=C9D1D9" alt="KAIRO Repo" />
@@ -363,7 +240,6 @@
 
 <div align="center">
 
-<!-- FOOTER SIGNAL -->
 <p><i>"The best way to predict the future is to build it."</i></p>
 
 <p align="center">
