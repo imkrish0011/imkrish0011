@@ -38,28 +38,42 @@
 
 01 // SYSTEM MANIFEST
 
-# krish@imkrish0011:~$ cat profile.yaml
+<table>
+<tr>
+<td width="46%" valign="top">
+<img src="https://img.shields.io/badge/krish@imkrish0011-whoami-D97757?style=for-the-badge&logo=gnubash&logoColor=F0F6FC&labelColor=161B22" alt="whoami" />
+<br/><br/>
+<b>Krish Sharma</b> — CS undergraduate engineering high-density cloud simulators, formal AI memory systems, quantum circuit workstations, and zero-knowledge web tools.
+<br/><br/>
+<code>SIGNATURE</code> &nbsp;<kbd>01001011</kbd> <sub>(Binary 'K')</sub><br/>
+<code>BASE</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Greater Noida, IN · <code>UTC+05:30</code><br/>
+<code>METHOD</code> &nbsp;&nbsp;&nbsp;&nbsp; <i>Built it. Broke it. Fixed it.</i><br/>
+<code>DESIGN</code> &nbsp;&nbsp;&nbsp;&nbsp; Dark-mode default · zero clutter<br/>
+<code>RULE #1</code> &nbsp;&nbsp;&nbsp; Build only what is genuinely worth making.
+</td>
+<td width="54%" valign="top">
+<img src="https://img.shields.io/badge/RUNTIME-ACTIVE%20THREADS-58A6FF?style=for-the-badge&logo=linux&logoColor=F0F6FC&labelColor=161B22" alt="Active Threads" />
+<br/><br/>
+<img src="https://img.shields.io/badge/SHIPPING-ArchViz%20Studio-D97757?style=flat-square&labelColor=161B22" alt="Shipping" />
 
-identity:
-  name: Krish Sharma
-  signature: "01001011"  # Binary 'K'
-  role: CS Undergrad · Systems & Applied AI Builder
-  location: Greater Noida, India (IST / UTC+05:30)
 
-philosophy:
-  method: "Built it. Broke it. Fixed it."
-  design: "Dark-mode default · high-density · zero fluff"
-  rule_01: "Build only what is genuinely worth making."
 
-currently:
-  shipping:
-    - "ArchViz Studio — Cloud Infra Simulator & Go Agent (530+ beta users)"
-    - "ChronoHMG — Formal AI Memory Operating System (64p paper + Python SDK)"
-  exploring:
-    - "Hierarchical Agent Memory Graphs & MCP"
-    - "OpenQASM 3.0 Hardware Transpilation & QEC"
-  reading: "Nexus — Yuval Noah Harari"
 
+  <sub>Scaling cloud infrastructure simulation, 5 compiler-validated IaC engines & the 7.1 MB Go monitoring agent (<b>530+ open beta users</b>).</sub>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/RESEARCH-ChronoHMG%20MOS-A371F7?style=flat-square&labelColor=161B22" alt="Research" />
+  <br/>
+
+  <sub>Formalizing hierarchical agent memory graphs (64-page paper, 8 axioms, 14 theorems) & shipping the zero-dependency Python kernel + MCP daemon.</sub>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/EXPLORING-OpenQASM%203.0%20%26%20QEC-58A6FF?style=flat-square&labelColor=161B22" alt="Exploring" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/READING-Nexus%20(Harari)-21262D?style=flat-square&labelColor=161B22" alt="Reading" />
+</td>
+
+
+</tr>
+</table>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2" alt="divider" />
 
@@ -173,65 +187,83 @@ currently:
 </tr>
 </table>
 
-<!-- INTERACTIVE ARCHITECTURE DRAWERS -->
+<!-- INTERACTIVE ARCHITECTURE BLUEPRINTS (100% HTML — NEVER BREAKS) -->
 <details>
-<summary><b>⚡ Expand Interactive Architecture Map — Engineering Ecosystem</b></summary>
+<summary><b>⚡ Expand Engineering Ecosystem — Domain Architecture Map</b></summary>
 
 
 
 
-graph LR
-    subgraph KS["01001011 // KRISH SHARMA"]
-        direction TB
-        C["Cloud & Infra"]
-        A["AI & Memory OS"]
-        Q["Quantum Systems"]
-        P["Privacy & Web"]
-    end
-
-    C --> C1["ArchViz Studio<br/>150+ Primitives · 1M RPS · 5 IaC Engines"]
-    C --> C2["ArchViz Local Agent<br/>Go Binary · 7.1 MB RAM · Auto Crash Ops"]
-
-    A --> A1["ChronoHMG<br/>3-Layer Temporal Graph · SQLite WAL · MCP"]
-    A --> A2["DhanMitr<br/>2-Stage RAG · Hinglish Voice AI"]
-    A --> A3["PITSTART.AI<br/>F1 Pace ML & Tyre-Wear Physics"]
-
-    Q --> Q1["Hilbert Quantum Studio<br/>OpenQASM 3.0 · 16q Sim · Surface Code QEC"]
-
-    P --> P1["KAIRO<br/>Web Crypto E2EE · Zero-Retention"]
-    P --> P2["justkrish.me<br/>Interactive Terminal Portfolio"]
-
-    style KS fill:#0D1117,stroke:#30363D,color:#F0F6FC
-    style C fill:#161B22,stroke:#D97757,color:#F0F6FC
-    style A fill:#161B22,stroke:#A371F7,color:#F0F6FC
-    style Q fill:#161B22,stroke:#58A6FF,color:#F0F6FC
-    style P fill:#161B22,stroke:#10B981,color:#F0F6FC
-
+<table>
+<tr>
+<th align="left">Domain</th>
+<th align="left">Production Systems</th>
+<th align="left">Core Engineering Specs</th>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/CLOUD_%26_INFRA-D97757?style=flat-square&labelColor=161B22" alt="Cloud" /></td>
+<td><b>ArchViz Studio</b> + <b>Go Local Agent</b></td>
+<td><code>150+ Primitives</code> → <code>1M RPS Sim</code> → <code>5 IaC Compilers</code> → <code>7.1 MB Go Daemon</code></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/AI_%26_MEMORY_OS-A371F7?style=flat-square&labelColor=161B22" alt="AI" /></td>
+<td><b>ChronoHMG</b> · <b>DhanMitr</b> · <b>PITSTART.AI</b></td>
+<td><code>3-Layer Graph</code> · <code>SQLite WAL + MCP</code> · <code>2-Stage RAG</code> · <code>F1 Pace ML</code></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/QUANTUM_SYSTEMS-58A6FF?style=flat-square&labelColor=161B22" alt="Quantum" /></td>
+<td><b>Hilbert Quantum Studio</b></td>
+<td><code>OpenQASM 3.0</code> → <code>16q Float64Array Sim</code> → <code>8-QPU Pareto</code> → <code>Surface Code QEC</code></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/PRIVACY_%26_WEB-10B981?style=flat-square&labelColor=161B22" alt="Privacy" /></td>
+<td><b>KAIRO</b> · <b>justkrish.me</b></td>
+<td><code>Web Crypto E2EE</code> · <code>Zero-Retention Logs</code> · <code>Terminal Portfolio OS</code></td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary><b>🧬 Expand ChronoHMG — 3-Layer Temporal Memory Graph</b></summary>
+<summary><b>🧬 Expand ChronoHMG — 3-Layer Temporal Memory Pipeline</b></summary>
 
 
 
 
-flowchart LR
-    IN["Agent / User Turn"] --> G{"Gate &<br/>Taint Check"}
-    G -->|Verified| L1["Layer 1: Atomic Facts<br/>(Valid-From / Valid-Until)"]
-    L1 --> L2["Layer 2: Concepts<br/>(Evidence Decay & Consolidation)"]
-    L2 --> L3["Layer 3: Categories<br/>(Hierarchical Retrieval Index)"]
-    L3 --> S[("SQLite WAL +<br/>Hash-Chained JSONL")]
-    S --> D["chronohmgd Daemon<br/>(MCP / REST)"]
-
-    style IN fill:#161B22,stroke:#30363D,color:#F0F6FC
-    style G fill:#161B22,stroke:#D97757,color:#F0F6FC
-    style L1 fill:#161B22,stroke:#58A6FF,color:#F0F6FC
-    style L2 fill:#161B22,stroke:#A371F7,color:#F0F6FC
-    style L3 fill:#161B22,stroke:#10B981,color:#F0F6FC
-    style S fill:#0D1117,stroke:#D97757,color:#F0F6FC
-    style D fill:#161B22,stroke:#E6EDF3,color:#F0F6FC
-
+<table>
+<tr>
+<td align="center" width="20%" valign="top">
+<img src="https://img.shields.io/badge/01-INGEST_%26_GATE-D97757?style=flat-square&labelColor=161B22" alt="Ingest" />
+<br/><br/>
+<b>Scope & Taint Guard</b><br/>
+<sub>Restricts session discovery to repo scope; blocks untrusted web taint from promoting to active memory.</sub>
+</td>
+<td align="center" width="20%" valign="top">
+<img src="https://img.shields.io/badge/02-LAYER_1_FACTS-58A6FF?style=flat-square&labelColor=161B22" alt="Layer 1" />
+<br/><br/>
+<b>Atomic Facts</b><br/>
+<sub>Stores provenance + <code>valid_from</code> / <code>valid_until</code> intervals instead of destructive overwrites.</sub>
+</td>
+<td align="center" width="20%" valign="top">
+<img src="https://img.shields.io/badge/03-LAYER_2_CONCEPTS-A371F7?style=flat-square&labelColor=161B22" alt="Layer 2" />
+<br/><br/>
+<b>Decay & Proof</b><br/>
+<sub>Separates tentative claims from trusted habits via evidence weighting & temporal decay.</sub>
+</td>
+<td align="center" width="20%" valign="top">
+<img src="https://img.shields.io/badge/04-LAYER_3_GRAPH-10B981?style=flat-square&labelColor=161B22" alt="Layer 3" />
+<br/><br/>
+<b>Category Index</b><br/>
+<sub>Hierarchical retrieval routes only relevant memory subgraphs into agent context windows.</sub>
+</td>
+<td align="center" width="20%" valign="top">
+<img src="https://img.shields.io/badge/05-STORAGE_%26_MCP-E6EDF3?style=flat-square&labelColor=161B22" alt="Storage" />
+<br/><br/>
+<b><code>chronohmgd</code></b><br/>
+<sub>SQLite WAL + hash-chained JSONL cold archive exposed over MCP & REST APIs.</sub>
+</td>
+</tr>
+</table>
 
 </details>
 
