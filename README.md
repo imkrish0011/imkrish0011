@@ -23,14 +23,6 @@
 <a href="mailto:krish.qcai@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20Hello-090C10?style=for-the-badge&logo=gmail&logoColor=D97757&labelColor=161B22" alt="Email" /></a>
 </p>
 
-<!-- LIVE STATUS STRIP -->
-<p align="center">
-<img src="https://img.shields.io/badge/OPERATIONAL-Greater%20Noida%2C%20IN-21262D?style=flat-square&logo=statuspage&logoColor=10B981&labelColor=161B22" alt="Operational" />
-<img src="https://img.shields.io/badge/ARCHVIZ%20BETA-530%2B%20Users-D97757?style=flat-square&labelColor=161B22" alt="ArchViz Users" />
-<img src="https://img.shields.io/badge/PARALLAX%202026-Runner--Up-58A6FF?style=flat-square&labelColor=161B22" alt="PARALLAX 2026" />
-<img src="https://img.shields.io/badge/CHRONOHMG-64p%20Research%20Paper-A371F7?style=flat-square&labelColor=161B22" alt="ChronoHMG" />
-</p>
-
 </div>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D97757,100:0D1117&height=2" alt="divider" />
@@ -153,7 +145,7 @@
 </tr>
 </table>
 
-<!-- CHRONOHMG VISUAL PIPELINE STRIP (100% SINGLE-FILE RENDERABLE) -->
+<!-- CHRONOHMG VISUAL PIPELINE STRIP -->
 <div align="center">
 <sub><b>CHRONOHMG // 3-LAYER TEMPORAL MEMORY OPERATING SYSTEM PIPELINE</b></sub>
 <br/><br/>
@@ -202,15 +194,23 @@
 
 <div align="center">
 
+<!-- COMPACT TELEMETRY + STREAK -->
 <p align="center">
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=imkrish0011&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=21262D&title_color=D97757&icon_color=D97757&text_color=C9D1D9&include_all_commits=true&count_private=true&custom_title=KRISH%20%2F%2F%20TELEMETRY" alt="GitHub Stats" />
-<img width="48%" src="https://streak-stats.demolab.com/?user=imkrish0011&background=0D1117&border=21262D&stroke=21262D&ring=D97757&fire=D97757&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=D97757&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+<img height="150" src="https://github-stats-extended.vercel.app/api?username=imkrish0011&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=21262D&title_color=D97757&icon_color=D97757&text_color=C9D1D9&include_all_commits=true&count_private=true&custom_title=KRISH%20%2F%2F%20TELEMETRY" alt="GitHub Stats" />
+<img height="150" src="https://streak-stats.demolab.com/?user=imkrish0011&background=0D1117&border=21262D&stroke=21262D&ring=D97757&fire=D97757&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=D97757&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
 </p>
 
+<!-- LIVE CONTRIBUTION ACTIVITY WAVE GRAPH -->
 <p align="center">
-<img width="72%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=imkrish0011&layout=compact&langs_count=8&card_width=540&bg_color=0D1117&border_color=21262D&title_color=D97757&text_color=C9D1D9&custom_title=LANGUAGE%20MATRIX" alt="Language Matrix" />
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=imkrish0011&bg_color=0D1117&color=C9D1D9&line=D97757&point=F8FAFC&area=true&area_color=D97757&hide_border=false&custom_title=CONTRIBUTION%20TELEMETRY%20%2F%2F%20LAST%2031%20DAYS" alt="Contribution Activity Graph" />
 </p>
 
+<!-- WIDE HORIZONTAL LANGUAGE MATRIX -->
+<p align="center">
+<img width="68%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=imkrish0011&layout=compact&langs_count=8&card_width=540&bg_color=0D1117&border_color=21262D&title_color=D97757&text_color=C9D1D9&custom_title=LANGUAGE%20MATRIX" alt="Language Matrix" />
+</p>
+
+<!-- MATCHED OPEN-SOURCE REPO CARDS -->
 <p align="center">
 <a href="https://github.com/imkrish0011/kairo">
 <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=imkrish0011&repo=kairo&bg_color=0D1117&border_color=21262D&title_color=D97757&icon_color=58A6FF&text_color=C9D1D9" alt="KAIRO Repo" />
