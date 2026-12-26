@@ -200,9 +200,9 @@
 <img height="150" src="https://streak-stats.demolab.com/?user=imkrish0011&background=0D1117&border=21262D&stroke=21262D&ring=D97757&fire=D97757&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=D97757&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
 </p>
 
-<!-- LIVE CONTRIBUTION ACTIVITY WAVE GRAPH -->
+<!-- LIVE CONTRIBUTION ACTIVITY WAVE GRAPH (CLOUDFLARE WORKERS 2026 HOST) -->
 <p align="center">
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=imkrish0011&bg_color=0D1117&color=C9D1D9&line=D97757&point=F8FAFC&area=true&area_color=D97757&hide_border=false&custom_title=CONTRIBUTION%20TELEMETRY%20%2F%2F%20LAST%2031%20DAYS" alt="Contribution Activity Graph" />
+<img width="96%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=imkrish0011&bg_color=0D1117&color=C9D1D9&line=D97757&point=F8FAFC&area=true&area_color=D97757&hide_border=false&custom_title=CONTRIBUTION%20TELEMETRY%20%2F%2F%20LAST%2031%20DAYS" alt="Contribution Activity Graph" />
 </p>
 
 <!-- WIDE HORIZONTAL LANGUAGE MATRIX -->
